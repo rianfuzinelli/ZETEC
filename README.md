@@ -1,51 +1,27 @@
+# Zetec
 
-# 📄 Zetec Project
-**Este repositório contém a landing page moderna e de alto desempenho desenvolvida para apresentação e desenvolvimento de projetos, construída com tecnologias modernas como React, TypeScript, Tailwind CSS e shadcn-ui**. 
+The website of an accounting office in Sertãozinho, Brazil, built as a university extension project.
 
+**[See it live](https://rian-fuzinelli.github.io/ZETEC/)**
 
->*Explore este README para entender como configurar, desenvolver, editar e publicar o projeto.*
+## What it has
 
-## 🚀 Overview
+- Pages in Portuguese, English and Spanish.
+- Sections for services, news, the office's differentials and contact.
+- A direct WhatsApp button.
+- A credits section for the students and partners behind the project.
 
-Zetec é uma **landing page profissional** focada em:
+## Built with
 
-- Alta performance e foco na experiência de usuário
-- Código modular, escalável e fácil de manter
-- Integração rápida com plataformas de deploy  
+React, TypeScript, Vite, Tailwind CSS, shadcn/ui and i18next. GitHub Actions publishes it to GitHub Pages.
 
->*Este projeto serve como front-end principal de serviços contábeis, pronto para contribuições, testes e deploys confiáveis.*
+## Running locally
 
-## 🛠 Technology Stack 💻
-
-| Tecnologia       | Propósito          | Benefício |
-|-----------------|------------------|-----------|
-| **Vite**         | Build Tool        | Servidor de desenvolvimento super rápido e builds otimizadas |
-| **React**        | Biblioteca de UI  | Estrutura declarativa baseada em componentes |
-| **TypeScript**   | Linguagem         | Tipagem estática para código mais seguro e manutenção facilitada |
-| **Tailwind CSS** | Styling           | Framework utilitário para estilização rápida e consistente |
-| **shadcn-ui**    | Component Library | Componentes React acessíveis e reutilizáveis |
-
-## 💻 Local Development Setup
-
->*Antes de começar, instale **Node.js** e **npm**.  Recomendamos o uso de [**nvm**](https://github.com/nvm-sh/nvm) para gerenciar versões.*
+You need [Node.js](https://nodejs.org/).
 
 ```bash
-# 1. Clone o repositório
-git clone https://github.com/rian-fuzinelli/zetec-contabil-landing.git
-
-# 2. Entre na pasta do projeto
-cd zetec-contabil-landing
-
-# 3. Instale as dependências
+git clone https://github.com/rian-fuzinelli/ZETEC.git
+cd ZETEC
 npm install
-
-# 4. Inicie o servidor de desenvolvimento
 npm run dev
-
-
-
-
-
-
-
-
+```
