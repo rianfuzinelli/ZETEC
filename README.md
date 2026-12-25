@@ -2,7 +2,7 @@
 
 The website of an accounting office in Sertãozinho, Brazil, built as a university extension project.
 
-**[See it live](https://rian-fuzinelli.github.io/ZETEC/)**
+**[See it live](https://rianfuzinelli.github.io/ZETEC/)**
 
 ## What it has
 
@@ -20,7 +20,7 @@ React, TypeScript, Vite, Tailwind CSS, shadcn/ui and i18next. GitHub Actions pub
 You need [Node.js](https://nodejs.org/).
 
 ```bash
-git clone https://github.com/rian-fuzinelli/ZETEC.git
+git clone https://github.com/rianfuzinelli/ZETEC.git
 cd ZETEC
 npm install
 npm run dev
